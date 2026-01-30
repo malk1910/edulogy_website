@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./blog-grid-sidebar.css">
+    <link rel="shortcut icon" href="images/green & blue logo.png"  type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="https://kit.fontawesome.com/6cdd0a7b37.js" crossorigin="anonymous"></script>
+
+    <title>Grid Sidebar</title>
+</head>
+<body>
+<!--     LOADER         -->
+    <div id="loader">
+        <img src="./images/loader.gif" alt="Loading...">
+    </div>
+
+ <!-- Heading -->
+    <header>
+
+        <div class="container">
+
+<!-- Top bar -->
+        <nav class="top-navbar">
+
+            <ul class="left-col">
+                <li><i class="fa fa-phone"></i>  +90 543 123 45 67 </li>
+                <li href="#"><i class="fa fa-envelope"></i>info@yoursite.com</li>
+            </ul>
+
+            <ul class="right-col">
+                <li><i class="fa fa-facebook-square"></i></li>
+                <li><i class="fa fa-twitter-square"></i></li>
+                <li><i class="fa fa-google-plus-square"></i></li>
+                <li><i class="fa fa-linkedin-square"></i></li>
+                <li><i class="fa fa-pinterest-square"></i></li>            
+            </ul>        
+        </nav>
+
+        <div class="bottom-navbar">
+
+          
+            <div class="logo">
+                <img src="./images/logo.png">
+            </div>
+
+            
+  <div class="burger-lines">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+            <ul class="menu-bar">
+
+                <li><a href="./index.html">Home</a></li>
+
+                <li class="dropdown mega-menu">
+                    <button class="dropbtn">Mega Menu 
+                        <i class="fa fa-caret-down"></i>
+                      </button>
+                      <div class="dropdown-content">
+
+                        <div class="links">
+                        <h4>Course Pages</h4>
+                        <a href="#" >Course Name 01</a>
+                        <a href="#" >Course Name 02</a>
+                        <a href="#">Course Name 03</a>
+                        <a href="#">Course Name 04</a>
+                        <a href="#">Course Name 05</a>
+                        <a href="#">Course Name 06</a>
+                        <a href="#">Course Name 07</a>
+                        <a href="#">Course Name 08</a>
+                        <a href="#">Course Name 09</a>
+                    </div>
+
+                    <div class="right-content">
+                        <img src="./images/course_01.jpg">
+
+                        <h5>Learning Bootstrap Framework</h5>
+                        <p>$22.00</p>
+                        <button class="course">View Courses</button>
+                    </div>
+                        </div>
+                </li>
+
+                <li><a href="./event.html">Events</a></li>
+
+                <li class="dropdown shop-dropdown">
+                    <button class="dropbtn">Shop
+                        <i class="fa fa-caret-down"></i>
+                      </button>
+                      
+                      <div class="dropdown-content shop-menu">
+                       <a href="./shop-layout.html" >Shop Layout</a>
+                       <!-- <a href="#shop-single" >Shop Single</a> -->
+                        </div>
+                </li>
+
+                <li class="dropdown blog-dropdown">
+                    <button class="dropbtn">Blog
+                        <i class="fa fa-caret-down"></i>
+                      </button>
+                      <div class="dropdown-content blog-menu">
+                        <a href="./blog-right-sidebar.html">Blog right sidebar</a>
+                        <a href="./blog-left-sidebar.html">Blog left sidebar</a>
+                        <a href="./blog-grid-sidebar.html" >Blog grid sidebar</a>
+                        <!-- <a href="blog-grid-fullwidth.html" >Blog grid fullwidth</a> -->
+                        <a href="./blog-single.html">Blog Single</a>
+
+                         </div>
+                </li>
+
+                <li><a href="contact.html" >Contact</a></li>
+
+                <li><i class="fa fa-search"></i></li>
+
+                <li><i class="fa fa-shopping-basket"></i></li>
+
+            </ul>
+    </div>
+</div>
+    </header>
+
+
+    
+     <!--START BLOG SECTION -->
+<div class="blog-header">
+    <h1>Blog & News</h1>
+    <p><span>Edulogy</span> → Blog</p>
+</div>
+  
+ 
+  <section class="blog-wrapper">
+    <div class="blog-container">
+  
+      <!-- LEFT CONTENT -->
+      <div class="blog-main">
+
+        <!-- BLOG ONE -->
+        <div class="blog-card">
+            <img src="./images/blog_01.jpg" class="blog-img">
+        <small class="category">TIPS & TRICKS</small>
+        <h2>Buy a Macbook and learn code today like a pro</h2>
+  
+        <p class="desc">
+            Nulla nisl velit, lobortis vel luctus eu, rutrum ac elit.
+             Donec nec condimentum libero. Maecenas rutrum sit amet mi 
+             vel hendrerit. Praesent tempor id.  
+        </p>
+       
+        <div class="details">
+            <div class="det">
+                <p><i class="fa fa-user"></i>Edulogy</p>
+            <p><i class="fa fa-clock"></i>12 June</p>
+            <p><i class="fa fa-eye"></i>444 views</p>
+            </div>
+          </div>
+    </div>
+
+<!-- BLOG TWO -->
+<div class="blog-card">
+   
+        <img src="./images/blog_02.jpg" class="blog-img">
+    <small class="category">Language</small>
+    <h2>Learn English Online with our professional teachers</h2>
+
+    <p class="desc">
+        Integer pellentesque justo vitae nisl sagittis, nec tristique erat tincidunt.
+         Nunc varius euismod arcu ut volutpat. Praesent massa ex, sodales nullam.  
+    </p>
+   
+    <div class="details">
+        <div class="det">
+            <p><i class="fa fa-user"></i>Amanda</p>
+        <p><i class="fa fa-clock"></i>12 June</p>
+        <p><i class="fa fa-eye"></i>455 views</p>
+        </div>
+      </div>
+      </div>
+
+    
+   <!-- BLOG THREE -->
+  
+    <div class="blog-card">
+        <img src="./images/blog_03.jpg" class="blog-img">
+    <small class="category">TIPS & TRICKS</small>
+    <h2>Working with team members for new projects</h2>
+
+    <p class="desc">
+        Nulla nisl velit, lobortis vel luctus eu, rutrum ac elit.
+         Donec nec condimentum libero. Maecenas rutrum sit amet mi 
+         vel hendrerit. Praesent tempor id.  
+    </p>
+   
+    <div class="details">
+        <div class="det">
+            <p><i class="fa fa-user"></i>Bob DOE</p>
+        <p><i class="fa fa-clock"></i>12 June</p>
+        <p><i class="fa fa-eye"></i>444 views</p>
+        </div>
+      </div>
+</div>
+       
+ 
+<!-- BLOG FOUR -->
+
+    <div class="blog-card">
+        <img src="./images/blog_04.jpg" class="blog-img">
+    <small class="category">TIPS & TRICKS</small>
+    <h2>What will you after complete all courses on Edulogy?</h2>
+
+    <p class="desc">
+        Nulla nisl velit, lobortis vel luctus eu, rutrum ac elit.
+         Donec nec condimentum libero. Maecenas rutrum sit amet mi 
+         vel hendrerit. Praesent tempor id.  
+    </p>
+   
+    <div class="details">
+        <div class="det">
+            <p><i class="fa fa-user"></i>Bob DOE</p>
+        <p><i class="fa fa-clock"></i>01 June</p>
+        <p><i class="fa fa-eye"></i>55 views</p>
+        </div>
+      </div>
+</div>
+</div>
+       
+  
+      <!-- RIGHT SIDEBAR -->
+      <div class="blog-sidebar">
+  
+        <!-- AD -->
+        <div class="ad-box">
+          <img src="./images/banner.jpeg">
+          <hr>
+        </div>
+        <!-- POPULAR POSTS -->
+        <div class="sidebar-box">
+          <h3>Popular Posts</h3>
+  
+          <div class="post">
+            <img src="./images/blog_small_01.jpg">
+            <div>
+              <p>Learning English Like a Pro..</p>
+              <small>4 DAYS AGO ·  by EDULOGY TEAM</small>
+            </div>
+          </div>
+  
+          <div class="post">
+            <img src="./images/blog_small_02.jpg">
+            <div>
+              <p>How to create a beautiful website with Bootstrap</p>
+              <small>5 DAYS AGO ·  by BOBY DOE</small>
+            </div>
+          </div>
+
+          <div class="post">
+            <img src="./images/blog_small_03.jpg">
+            <div>
+              <p>Don't forget to update your Google web master tools</p>
+              <small>6 DAYS AGO .  by Martin</small>
+            </div>
+          </div>
+          <hr>
+        </div>
+  
+        <!-- NEWSLETTER -->
+        <div class="sidebar-box">
+          <h3>Subscribe Our Newsletter</h3>
+          <p>You can opt out of our newsletters at any time. See our privacy policy.
+          </p>
+          <form>
+            <input type="email" placeholder="Enter email here.." required>
+            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+          </form>
+          <hr>
+        </div>
+
+        <!-- POPULAR TAGS -->
+
+        <div class="sidebar">
+            <h3>Popular Tags</h3>
+            <div class="popular-tags">
+                <span class="tag">course</span>
+                <span class="tag">web design</span>
+                <span class="tag">development</span>
+                <span class="tag">language</span>
+                <span class="tag">teacher</span>
+                <span class="tag">speaking</span>
+                <span class="tag">material</span>
+                <span class="tag">css3</span>
+                <span class="tag">html</span>
+                <span class="tag">learning</span>
+            </div>
+            <hr>
+        </div>
+
+        </div>
+         <!-- PAGINATION -->
+
+          
+<ul class="pagination">
+    <li><a href="#">&laquo;</a></li>
+    <li><a href="./blog-right-sidebar.html">1</a></li>
+    <li><a href="./blog-left-sidebar.html">2</a></li>
+    <li><a href="./blog-grid-sidebar.html">3</a></li>
+    <!-- <li><a href="blog-grid-fullwidth.html">4</a></li> -->
+    <li><a  href="./blog-single.html">4</a></li>
+    <li><a href="#">&raquo;</a></li>
+  </ul>
+
+
+   
+  </section>
+
+
+<!-- FOOTER SECTION -->
+
+<footer class="footer">
+    <div class="container">
+  
+      <div class="footer-top">
+  
+        <div class="footer-section newsletter">
+          <h3>Subscribe Our Newsletter</h3>
+          <p>You can opt out of our newsletters at any time.
+            See our privacy policy</p>
+  
+          <form>
+            <input type="email" placeholder="Enter email here.." required>
+            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+  
+        <div class="footer-section join">
+          <h3>Join us today</h3>
+          <p>Would you like to earn your profits by joining our team? Join us without losing time.</p>
+          <p><a href="#">Become a Teacher →</a></p>
+        </div>   
+  
+        <div class="footer-section tags">
+            <h3>Popular Tags</h3>
+            <div class="tags">
+              <span class="tag">course</span>
+              <span class="tag">web design</span>
+              <span class="tag">development</span>
+              <span class="tag">language</span>
+              <span class="tag">teacher</span>
+              <span class="tag">speaking</span>
+              <span class="tag">material</span>
+              <span class="tag">css3</span>
+              <span class="tag">html</span>
+              <span class="tag">learning</span>
+            </div>
+          </div>
+  
+          <div class="footer-section support">
+            <h3>Support</h3>
+            <ul>
+              <li><a href="#">Terms of Use</a></li>
+              <li><a href="#">Copyrights</a></li>
+              <li><a href="#">Create a Ticket</a></li>
+              <li><a href="#">Pricing & Plans</a></li>
+              <li><a href="#">Carrier</a></li>
+              <li><a href="#">Trademark</a></li>
+            </ul>
+          </div>
+        </div> 
+  
+        <div class="footer-bottom">
+            <div class="logo">Edulogy</div>
+            <p>Design : HTML.Design</p>
+          </div>
+      
+        </div>
+      </footer>
+    
+
+
+    <script src="./script.js"></script>
+    </body>
+    </html>
